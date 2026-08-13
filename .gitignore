@@ -1,0 +1,58 @@
+# ===== 敏感信息（绝不提交） =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ===== 运行时 / 数据库 =====
+.agent_state.db*
+*.db
+*.db-shm
+*.db-wal
+
+# ===== 虚拟环境 / 缓存 =====
+.venv/
+**/__pycache__/
+*.pyc
+
+# ===== WorkBuddy 内部数据 =====
+.workbuddy/
+
+# ===== 测试与临时产物 =====
+fibo.py
+sum.py
+hellokitty.txt
+test_edit.txt
+hello.txt
+docs/
+*.log
+
+# ===== deepagents 第三方仓库内容（官方克隆，非本项目代码）=====
+deepagents/.git/
+deepagents/libs/
+deepagents/examples/
+deepagents/openwiki/
+deepagents/tests/
+deepagents/scripts/
+deepagents/.github/
+deepagents/Makefile
+deepagents/action.yml
+deepagents/LICENSE
+deepagents/README.md
+deepagents/ACTION.md
+deepagents/AGENTS.md
+deepagents/CHANGELOG.md
+deepagents/release-please-config.json
+deepagents/THREAT_MODEL.md
+deepagents/.gitignore
+deepagents/.dockerignore
+deepagents/.githooks/
+deepagents/.markdownlint.json
+deepagents/.mcp.json
+deepagents/.pre-commit-config.yaml
+deepagents/.release-please-manifest.json
+deepagents/.vscode/
+deepagents/.editorconfig
+deepagents/.devcontainer/
+deepagents/.yamllint*

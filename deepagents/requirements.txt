@@ -1,0 +1,9 @@
+# ===== Agent 服务依赖 =====
+# deepagents 框架请本地源码安装：pip install -e libs/deepagents
+langchain
+langchain-deepseek
+langgraph-checkpoint-sqlite
+fastapi
+uvicorn
+python-dotenv
+requests
